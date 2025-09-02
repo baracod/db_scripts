@@ -1,0 +1,6 @@
+exports/*
+!exports/.gitkeep
+old_database/*
+!old_database/.gitkeep
+.env
+
